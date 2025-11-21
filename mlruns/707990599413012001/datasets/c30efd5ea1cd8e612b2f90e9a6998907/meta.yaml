@@ -1,0 +1,11 @@
+digest: 9f52d471
+name: test_data
+profile: '{"num_rows": 30, "num_elements": 150}'
+schema: '{"mlflow_colspec": [{"type": "double", "name": "sepal length (cm)", "required":
+  true}, {"type": "double", "name": "sepal width (cm)", "required": true}, {"type":
+  "double", "name": "petal length (cm)", "required": true}, {"type": "double", "name":
+  "petal width (cm)", "required": true}, {"type": "integer", "name": "variety", "required":
+  true}]}'
+source: '{"tags": {"mlflow.user": "madhu", "mlflow.source.name": "train.py", "mlflow.source.type":
+  "LOCAL", "mlflow.source.git.commit": "b039a37899cac81e2d30569db5992a8fe426ce55"}}'
+source_type: code

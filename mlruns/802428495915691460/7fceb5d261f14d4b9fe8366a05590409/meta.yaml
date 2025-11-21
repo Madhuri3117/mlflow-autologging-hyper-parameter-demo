@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/802428495915691460/7fceb5d261f14d4b9fe8366a05590409/artifacts
+end_time: 1763691432099
+entry_point_name: ''
+experiment_id: '802428495915691460'
+lifecycle_stage: active
+run_id: 7fceb5d261f14d4b9fe8366a05590409
+run_name: defiant-skink-171
+run_uuid: 7fceb5d261f14d4b9fe8366a05590409
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763691432030
+status: 3
+tags: []
+user_id: madhu

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/802428495915691460/5d02d63c47064ef5952990a87000e30b/artifacts
+end_time: 1763691432409
+entry_point_name: ''
+experiment_id: '802428495915691460'
+lifecycle_stage: active
+run_id: 5d02d63c47064ef5952990a87000e30b
+run_name: adventurous-bee-294
+run_uuid: 5d02d63c47064ef5952990a87000e30b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763691432334
+status: 3
+tags: []
+user_id: madhu

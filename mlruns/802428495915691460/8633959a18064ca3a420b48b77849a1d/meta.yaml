@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/802428495915691460/8633959a18064ca3a420b48b77849a1d/artifacts
+deleted_time: 1763691607204
+end_time: 1763690011985
+entry_point_name: ''
+experiment_id: '802428495915691460'
+lifecycle_stage: deleted
+run_id: 8633959a18064ca3a420b48b77849a1d
+run_name: mysterious-pig-949
+run_uuid: 8633959a18064ca3a420b48b77849a1d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763690011911
+status: 4
+tags: []
+user_id: madhu

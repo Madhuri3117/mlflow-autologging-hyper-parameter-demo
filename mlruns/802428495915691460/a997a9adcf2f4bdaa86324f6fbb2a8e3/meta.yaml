@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/802428495915691460/a997a9adcf2f4bdaa86324f6fbb2a8e3/artifacts
+deleted_time: 1763691607205
+end_time: 1763689959377
+entry_point_name: ''
+experiment_id: '802428495915691460'
+lifecycle_stage: deleted
+run_id: a997a9adcf2f4bdaa86324f6fbb2a8e3
+run_name: legendary-foal-353
+run_uuid: a997a9adcf2f4bdaa86324f6fbb2a8e3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763689959318
+status: 4
+tags: []
+user_id: madhu

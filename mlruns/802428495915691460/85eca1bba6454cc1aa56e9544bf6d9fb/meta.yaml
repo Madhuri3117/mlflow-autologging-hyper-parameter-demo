@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/802428495915691460/85eca1bba6454cc1aa56e9544bf6d9fb/artifacts
+end_time: 1763691431644
+entry_point_name: ''
+experiment_id: '802428495915691460'
+lifecycle_stage: active
+run_id: 85eca1bba6454cc1aa56e9544bf6d9fb
+run_name: clean-penguin-903
+run_uuid: 85eca1bba6454cc1aa56e9544bf6d9fb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763691431538
+status: 3
+tags: []
+user_id: madhu

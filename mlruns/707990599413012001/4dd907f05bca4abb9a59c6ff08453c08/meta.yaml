@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/707990599413012001/4dd907f05bca4abb9a59c6ff08453c08/artifacts
+end_time: 1763684906670
+entry_point_name: ''
+experiment_id: '707990599413012001'
+lifecycle_stage: active
+run_id: 4dd907f05bca4abb9a59c6ff08453c08
+run_name: luxuriant-swan-140
+run_uuid: 4dd907f05bca4abb9a59c6ff08453c08
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763684901209
+status: 3
+tags: []
+user_id: madhu

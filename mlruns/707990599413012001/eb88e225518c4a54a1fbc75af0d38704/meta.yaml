@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/707990599413012001/eb88e225518c4a54a1fbc75af0d38704/artifacts
+end_time: 1763684131013
+entry_point_name: ''
+experiment_id: '707990599413012001'
+lifecycle_stage: active
+run_id: eb88e225518c4a54a1fbc75af0d38704
+run_name: peaceful-bass-118
+run_uuid: eb88e225518c4a54a1fbc75af0d38704
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763684125919
+status: 4
+tags: []
+user_id: madhu

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/707990599413012001/f713b715e24f400180b2d3eabbd7dd2a/artifacts
+end_time: 1763686174257
+entry_point_name: ''
+experiment_id: '707990599413012001'
+lifecycle_stage: active
+run_id: f713b715e24f400180b2d3eabbd7dd2a
+run_name: bald-worm-33
+run_uuid: f713b715e24f400180b2d3eabbd7dd2a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763686163797
+status: 3
+tags: []
+user_id: madhu

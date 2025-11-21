@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/802428495915691460/346fe1ec518e4967a7031da188d6098d/artifacts
+end_time: 1763690036280
+entry_point_name: ''
+experiment_id: '802428495915691460'
+lifecycle_stage: active
+run_id: 346fe1ec518e4967a7031da188d6098d
+run_name: bemused-swan-596
+run_uuid: 346fe1ec518e4967a7031da188d6098d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763690027970
+status: 4
+tags: []
+user_id: madhu

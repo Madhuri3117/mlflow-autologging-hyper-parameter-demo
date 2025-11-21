@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/802428495915691460/04e0380a96af42c28528bbb3d6793872/artifacts
+end_time: 1763691431719
+entry_point_name: ''
+experiment_id: '802428495915691460'
+lifecycle_stage: active
+run_id: 04e0380a96af42c28528bbb3d6793872
+run_name: brawny-worm-149
+run_uuid: 04e0380a96af42c28528bbb3d6793872
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763691431648
+status: 3
+tags: []
+user_id: madhu

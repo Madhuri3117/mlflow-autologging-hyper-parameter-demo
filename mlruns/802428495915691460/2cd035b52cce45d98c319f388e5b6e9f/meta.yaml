@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/802428495915691460/2cd035b52cce45d98c319f388e5b6e9f/artifacts
+deleted_time: 1763691607203
+end_time: 1763691315784
+entry_point_name: ''
+experiment_id: '802428495915691460'
+lifecycle_stage: deleted
+run_id: 2cd035b52cce45d98c319f388e5b6e9f
+run_name: grid_search
+run_uuid: 2cd035b52cce45d98c319f388e5b6e9f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763691307514
+status: 4
+tags: []
+user_id: madhu

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/madhu/Desktop/mlops3/advanced_mlflow/mlruns/707990599413012001/ac04e39bf91d4990b95032211216a81f/artifacts
+end_time: 1763683703483
+entry_point_name: ''
+experiment_id: '707990599413012001'
+lifecycle_stage: active
+run_id: ac04e39bf91d4990b95032211216a81f
+run_name: big-fly-950
+run_uuid: ac04e39bf91d4990b95032211216a81f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763683687676
+status: 4
+tags: []
+user_id: madhu
